@@ -1,0 +1,47 @@
+Windows Registry Editor Version 5.00
+
+; Add "Convert PNG to JPG" to context menu for PNG files
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPG]
+@="Convert PNG to JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"%1\""
+
+; Add "Convert PNG to JPG (Delete Original)" to context menu
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPGDelete]
+@="Convert PNG to JPG (Delete Original)"
+"Icon"="shell32.dll,4"
+
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPGDelete\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"--delete\" \"%1\""
+
+; Add to context menu for multiple selected PNG files
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPG]
+@="Convert PNG to JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPGDelete]
+@="Convert PNG to JPG (Delete Original)"
+"Icon"="shell32.dll,4"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPGDelete\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"--delete\" \"%1\""
+
+; Add to context menu for directories (to convert all PNG files in folder)
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPG]
+@="Convert PNG to JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"%1\\*.png\""
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPGDelete]
+@="Convert PNG to JPG (Delete Original)"
+"Icon"="shell32.dll,4"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPGDelete\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"--delete\" \"%1\\*.png\""

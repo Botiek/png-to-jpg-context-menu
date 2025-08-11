@@ -1,0 +1,25 @@
+Windows Registry Editor Version 5.00
+
+; Добавляем "Конвертировать PNG в JPG" в контекстное меню для PNG файлов
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPG]
+@="Конвертировать PNG в JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg.bat\" \"%1\""
+
+; Добавляем в контекстное меню для нескольких выбранных PNG файлов
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPG]
+@="Конвертировать PNG в JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg.bat\" \"%1\""
+
+; Добавляем в контекстное меню для папок (чтобы конвертировать все PNG файлы в папке)
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPG]
+@="Конвертировать PNG в JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg.bat\" \"%1\\*.png\""

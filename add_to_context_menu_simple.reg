@@ -1,0 +1,47 @@
+Windows Registry Editor Version 5.00
+
+; Добавляем "Конвертировать PNG в JPG" в контекстное меню для PNG файлов
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPG]
+@="Конвертировать PNG в JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"%1\""
+
+; Добавляем "Конвертировать PNG в JPG (с удалением)" в контекстное меню
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPGDelete]
+@="Конвертировать PNG в JPG (с удалением)"
+"Icon"="shell32.dll,4"
+
+[HKEY_CLASSES_ROOT\.png\shell\ConvertToJPGDelete\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"--delete\" \"%1\""
+
+; Добавляем в контекстное меню для нескольких выбранных PNG файлов
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPG]
+@="Конвертировать PNG в JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"%1\""
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPGDelete]
+@="Конвертировать PNG в JPG (с удалением)"
+"Icon"="shell32.dll,4"
+
+[HKEY_CLASSES_ROOT\SystemFileAssociations\.png\shell\ConvertToJPGDelete\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"--delete\" \"%1\""
+
+; Добавляем в контекстное меню для папок (чтобы конвертировать все PNG файлы в папке)
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPG]
+@="Конвертировать PNG в JPG"
+"Icon"="shell32.dll,3"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPG\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"%1\\*.png\""
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPGDelete]
+@="Конвертировать PNG в JPG (с удалением)"
+"Icon"="shell32.dll,4"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConvertPNGToJPGDelete\command]
+@="\"C:\\Scripts\\png to jpg\\convert_png_to_jpg_simple.bat\" \"--delete\" \"%1\\*.png\""
