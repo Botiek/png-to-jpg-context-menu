@@ -28,8 +28,6 @@ png-to-jpg-context-menu/
 ├── add_to_context_menu_simple_fixed.reg    # Реестр с русскими названиями
 ├── requirements.txt               # Зависимости Python
 ├── README.md                      # Основная документация
-├── README_SIMPLE.md              # Документация для простой версии
-└── FIX_ENCODING.md               # Исправление проблем с кодировкой
 ```
 
 ## 🚀 Быстрый старт
